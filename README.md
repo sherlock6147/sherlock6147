@@ -46,4 +46,4 @@ I build systems that actually run in production — not just prototypes.
 
 ### 📫 Reach Out
 - 💼 LinkedIn: https://www.linkedin.com/in/md-manzer-alam-0ba00280/  
-- 📧 Email: 18preneur@gmail.com
+- 📧 Email: mdmanzeralam3000@gmail.com
